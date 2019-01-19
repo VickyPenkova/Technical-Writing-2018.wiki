@@ -2,7 +2,7 @@
 **GitHub** is a distributed version-control platform where users can collaborate on or adopt open source code projects, fork code, share ideas and more. The following instruction can be found useful for all developers and IT geeks enjoying using the system.
 
 ## Task
-Remove repository from GitHub
+**Remove repository from GitHub**
 
 ## Summary
 In this section you will find instruction on how to delete a repository.
