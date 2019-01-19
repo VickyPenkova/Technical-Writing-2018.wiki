@@ -15,7 +15,7 @@ You have to be **logged** in with your credentials in **GitHub**.
 1. Having the **Home Page** view on GitHub go ahead and navigate to the **Repositories** section on
 left side of the screen.
 2. Click on the **repository** you wish to delete.
-3. Click on the "Settings" tab.
+3. Click on the "**Settings**" tab.
 4. Scroll down to the bottom of the page and click on "**Delete this repository**" button.
 5. Fill in the **name of the repository**.
 6. Click on "**I understand the consequences, delete this repository**" button.
